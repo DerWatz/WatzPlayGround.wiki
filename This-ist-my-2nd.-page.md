@@ -1,0 +1,1 @@
+And all You find is stupid text. 
